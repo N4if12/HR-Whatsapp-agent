@@ -31,3 +31,6 @@ An enterprise HR automation system built with **Laravel** and integrated with th
 ---
 
 > **Note:** Source code is kept private due to proprietary business logic and production credentials. Architecture diagrams, database schema samples, or a live walkthrough are available upon request during technical interviews.
+>
+> ## System Architecture
+![PulseHR Architecture](HR-Digram.drawio.png)
